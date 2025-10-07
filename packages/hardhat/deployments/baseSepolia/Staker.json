@@ -1,0 +1,285 @@
+{
+  "address": "0x77E572c2e725bD4BAf7f9692E326151ff5F2B65d",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "exampleExternalContractAddress",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "_stakeSender",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "_stakeAmount",
+          "type": "uint256"
+        }
+      ],
+      "name": "NewStake",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "balances",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "currentState",
+      "outputs": [
+        {
+          "internalType": "enum Staker.State",
+          "name": "",
+          "type": "uint8"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "exampleExternalContract",
+      "outputs": [
+        {
+          "internalType": "contract ExampleExternalContract",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "execute",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "isComplete",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "openForWithdraw",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "stake",
+      "outputs": [],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "threshold",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "timeLeft",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "withdraw",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "stateMutability": "payable",
+      "type": "receive"
+    }
+  ],
+  "transactionHash": "0x8e76b7c785cd0e770fe129fafbefc1fc8c7da88a74a9984db0b43e4803d85942",
+  "receipt": {
+    "to": null,
+    "from": "0x66844211c2B267844bA17b757D7Efa4E769F5AC4",
+    "contractAddress": "0x77E572c2e725bD4BAf7f9692E326151ff5F2B65d",
+    "transactionIndex": 9,
+    "gasUsed": "553677",
+    "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "blockHash": "0x3f0615648f307822191b438be2fb447ab0227129530142df74291d86227b55f3",
+    "transactionHash": "0x8e76b7c785cd0e770fe129fafbefc1fc8c7da88a74a9984db0b43e4803d85942",
+    "logs": [],
+    "blockNumber": 32037419,
+    "cumulativeGasUsed": "5093784",
+    "status": 1,
+    "byzantium": true
+  },
+  "args": [
+    "0x9E27b25dBC58AdeE976D3158c2Bff2158e1198d8"
+  ],
+  "numDeployments": 1,
+  "solcInputHash": "40ab67ee72ca6433e8884cd3e453478e",
+  "metadata": "{\"compiler\":{\"version\":\"0.8.20+commit.a1b79de6\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"address\",\"name\":\"exampleExternalContractAddress\",\"type\":\"address\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"anonymous\":false,\"inputs\":[{\"indexed\":false,\"internalType\":\"address\",\"name\":\"_stakeSender\",\"type\":\"address\"},{\"indexed\":false,\"internalType\":\"uint256\",\"name\":\"_stakeAmount\",\"type\":\"uint256\"}],\"name\":\"NewStake\",\"type\":\"event\"},{\"inputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"name\":\"balances\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"currentState\",\"outputs\":[{\"internalType\":\"enum Staker.State\",\"name\":\"\",\"type\":\"uint8\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"exampleExternalContract\",\"outputs\":[{\"internalType\":\"contract ExampleExternalContract\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"execute\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"isComplete\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"openForWithdraw\",\"outputs\":[{\"internalType\":\"bool\",\"name\":\"\",\"type\":\"bool\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"stake\",\"outputs\":[],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"threshold\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"timeLeft\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"withdraw\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"stateMutability\":\"payable\",\"type\":\"receive\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"contracts/Staker.sol\":\"Staker\"},\"evmVersion\":\"paris\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\",\"useLiteralContent\":true},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[]},\"sources\":{\"contracts/ExampleExternalContract.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\npragma solidity 0.8.20; //Do not change the solidity version as it negatively impacts submission grading\\n\\ncontract ExampleExternalContract {\\n    bool public completed;\\n\\n    function complete() public payable {\\n        completed = true;\\n    }\\n}\\n\",\"keccak256\":\"0x9d7b4fb853a08a242fd15aab47631e4df4b6a455c781c84a77e5888b9badf359\",\"license\":\"MIT\"},\"contracts/Staker.sol\":{\"content\":\"// SPDX-License-Identifier: MIT\\npragma solidity 0.8.20; // Only change if u know tf u r doing (i don't)\\n\\n\\nimport \\\"./ExampleExternalContract.sol\\\";\\n\\ncontract Staker {\\n\\n    event NewStake(address _stakeSender, uint _stakeAmount); \\n\\n    mapping (address => uint256) public balances; \\n\\n    uint256 public constant threshold = 1 ether; \\n\\n    enum State { StakingPeriod, Success, Withdraw } \\n\\n    State public currentState = State.StakingPeriod; \\n\\n\\n    uint256 deploymentTime = block.timestamp;\\n    uint256 deadline = deploymentTime + 72 hours;\\n    bool public openForWithdraw = false; \\n    bool public isComplete;\\n\\n\\n    ExampleExternalContract public exampleExternalContract;\\n    \\n    constructor(address exampleExternalContractAddress) {\\n        exampleExternalContract = ExampleExternalContract(exampleExternalContractAddress);\\n    }\\n\\n    modifier notCompleted(){\\n        isComplete = exampleExternalContract.completed();\\n        require(isComplete == false);\\n        _;\\n    }\\n\\n  \\n    function stake() public payable{ \\n        require(currentState == State.StakingPeriod && !openForWithdraw, \\\"Contract not open for staking\\\");\\n        require(msg.value > 0, \\\"Sem fundos para o staking\\\"); \\n        balances[msg.sender] += msg.value; \\n\\n        emit NewStake(msg.sender, msg.value); \\n    } \\n\\n    \\n    function execute() notCompleted public {\\n     \\n        require(currentState == State.StakingPeriod && block.timestamp > deadline, \\\"Can only execute once after deadline\\\");\\n\\n        \\n        if (address(this).balance >= threshold) {\\n          \\n            exampleExternalContract.complete{value: address(this).balance}();\\n            currentState = State.Success;\\n        } else {\\n            \\n            openForWithdraw = true;\\n            currentState = State.Withdraw;\\n        }\\n    }\\n\\n  \\n    function withdraw() notCompleted public {\\n        require(currentState == State.Withdraw && openForWithdraw, \\\"Contract not open for withdrawal\\\");\\n        require(balances[msg.sender] > 0, \\\"No funds staked to withdraw\\\");\\n\\n        uint amount = balances[msg.sender];\\n        balances[msg.sender] = 0;\\n        payable(msg.sender).transfer(amount);\\n    }\\n\\n  \\n    function timeLeft() public view returns(uint){\\n        uint256 remainingTime = deadline > block.timestamp ? deadline - block.timestamp : 0;\\n\\n        return remainingTime;\\n    }\\n    receive() external payable{\\n        stake();\\n    }    \\n}\",\"keccak256\":\"0x95dea86d877ff2c3a8ade82e53ba2b8737e05d67c4b31c4b97f5a6128edc7ecf\",\"license\":\"MIT\"}},\"version\":1}",
+  "bytecode": "0x60806040526001805460ff19169055426002819055610021906203f480610086565b6003556004805460ff1916905534801561003a57600080fd5b506040516108ab3803806108ab833981016040819052610059916100ad565b600480546001600160a01b03909216620100000262010000600160b01b03199092169190911790556100dd565b808201808211156100a757634e487b7160e01b600052601160045260246000fd5b92915050565b6000602082840312156100bf57600080fd5b81516001600160a01b03811681146100d657600080fd5b9392505050565b6107bf806100ec6000396000f3fe6080604052600436106100955760003560e01c806342cde4e81161005957806342cde4e81461014657806361461954146101625780639876a643146101775780639f75f227146101a1578063b2fa1c9e146101df57600080fd5b80630c3f6acf146100a95780631300a6d1146100d957806327e235e3146100fc5780633a4b66f1146101295780633ccfd60b1461013157600080fd5b366100a4576100a26101fe565b005b600080fd5b3480156100b557600080fd5b506001546100c39060ff1681565b6040516100d091906106d3565b60405180910390f35b3480156100e557600080fd5b506100ee610326565b6040519081526020016100d0565b34801561010857600080fd5b506100ee6101173660046106fb565b60006020819052908152604090205481565b6100a26101fe565b34801561013d57600080fd5b506100a261034d565b34801561015257600080fd5b506100ee670de0b6b3a764000081565b34801561016e57600080fd5b506100a26104ff565b34801561018357600080fd5b506004546101919060ff1681565b60405190151581526020016100d0565b3480156101ad57600080fd5b506004546101c7906201000090046001600160a01b031681565b6040516001600160a01b0390911681526020016100d0565b3480156101eb57600080fd5b5060045461019190610100900460ff1681565b600060015460ff166002811115610217576102176106bd565b148015610227575060045460ff16155b6102785760405162461bcd60e51b815260206004820152601d60248201527f436f6e7472616374206e6f74206f70656e20666f72207374616b696e6700000060448201526064015b60405180910390fd5b600034116102c85760405162461bcd60e51b815260206004820152601960248201527f53656d2066756e646f732070617261206f207374616b696e6700000000000000604482015260640161026f565b33600090815260208190526040812080543492906102e7908490610741565b9091555050604080513381523460208201527f42e99fbad9601d25ee3bb515eeee966f97c3c383adadbe5720f651df8c18989d910160405180910390a1565b6000804260035411610339576000610347565b426003546103479190610754565b92915050565b600460029054906101000a90046001600160a01b03166001600160a01b0316639d9a7fe96040518163ffffffff1660e01b8152600401602060405180830381865afa1580156103a0573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906103c49190610767565b6004805461ff0019166101009215158302179081905560ff91900416156103ea57600080fd5b600260015460ff166002811115610403576104036106bd565b148015610412575060045460ff165b61045e5760405162461bcd60e51b815260206004820181905260248201527f436f6e7472616374206e6f74206f70656e20666f72207769746864726177616c604482015260640161026f565b336000908152602081905260409020546104ba5760405162461bcd60e51b815260206004820152601b60248201527f4e6f2066756e6473207374616b656420746f2077697468647261770000000000604482015260640161026f565b33600081815260208190526040808220805490839055905190929183156108fc02918491818181858888f193505050501580156104fb573d6000803e3d6000fd5b5050565b600460029054906101000a90046001600160a01b03166001600160a01b0316639d9a7fe96040518163ffffffff1660e01b8152600401602060405180830381865afa158015610552573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906105769190610767565b6004805461ff0019166101009215158302179081905560ff919004161561059c57600080fd5b600060015460ff1660028111156105b5576105b56106bd565b1480156105c3575060035442115b61061b5760405162461bcd60e51b8152602060048201526024808201527f43616e206f6e6c792065786563757465206f6e636520616674657220646561646044820152636c696e6560e01b606482015260840161026f565b670de0b6b3a764000047106106a157600460029054906101000a90046001600160a01b03166001600160a01b031663522e1177476040518263ffffffff1660e01b81526004016000604051808303818588803b15801561067a57600080fd5b505af115801561068e573d6000803e3d6000fd5b50506001805460ff191681179055505050565b6004805460ff1990811660019081179092558154166002179055565b634e487b7160e01b600052602160045260246000fd5b60208101600383106106f557634e487b7160e01b600052602160045260246000fd5b91905290565b60006020828403121561070d57600080fd5b81356001600160a01b038116811461072457600080fd5b9392505050565b634e487b7160e01b600052601160045260246000fd5b808201808211156103475761034761072b565b818103818111156103475761034761072b565b60006020828403121561077957600080fd5b8151801515811461072457600080fdfea2646970667358221220379eb387e11df4f03f39ccb8683747163a6a7c8ef7a3101fde7dda7bbe3274d164736f6c63430008140033",
+  "deployedBytecode": "0x6080604052600436106100955760003560e01c806342cde4e81161005957806342cde4e81461014657806361461954146101625780639876a643146101775780639f75f227146101a1578063b2fa1c9e146101df57600080fd5b80630c3f6acf146100a95780631300a6d1146100d957806327e235e3146100fc5780633a4b66f1146101295780633ccfd60b1461013157600080fd5b366100a4576100a26101fe565b005b600080fd5b3480156100b557600080fd5b506001546100c39060ff1681565b6040516100d091906106d3565b60405180910390f35b3480156100e557600080fd5b506100ee610326565b6040519081526020016100d0565b34801561010857600080fd5b506100ee6101173660046106fb565b60006020819052908152604090205481565b6100a26101fe565b34801561013d57600080fd5b506100a261034d565b34801561015257600080fd5b506100ee670de0b6b3a764000081565b34801561016e57600080fd5b506100a26104ff565b34801561018357600080fd5b506004546101919060ff1681565b60405190151581526020016100d0565b3480156101ad57600080fd5b506004546101c7906201000090046001600160a01b031681565b6040516001600160a01b0390911681526020016100d0565b3480156101eb57600080fd5b5060045461019190610100900460ff1681565b600060015460ff166002811115610217576102176106bd565b148015610227575060045460ff16155b6102785760405162461bcd60e51b815260206004820152601d60248201527f436f6e7472616374206e6f74206f70656e20666f72207374616b696e6700000060448201526064015b60405180910390fd5b600034116102c85760405162461bcd60e51b815260206004820152601960248201527f53656d2066756e646f732070617261206f207374616b696e6700000000000000604482015260640161026f565b33600090815260208190526040812080543492906102e7908490610741565b9091555050604080513381523460208201527f42e99fbad9601d25ee3bb515eeee966f97c3c383adadbe5720f651df8c18989d910160405180910390a1565b6000804260035411610339576000610347565b426003546103479190610754565b92915050565b600460029054906101000a90046001600160a01b03166001600160a01b0316639d9a7fe96040518163ffffffff1660e01b8152600401602060405180830381865afa1580156103a0573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906103c49190610767565b6004805461ff0019166101009215158302179081905560ff91900416156103ea57600080fd5b600260015460ff166002811115610403576104036106bd565b148015610412575060045460ff165b61045e5760405162461bcd60e51b815260206004820181905260248201527f436f6e7472616374206e6f74206f70656e20666f72207769746864726177616c604482015260640161026f565b336000908152602081905260409020546104ba5760405162461bcd60e51b815260206004820152601b60248201527f4e6f2066756e6473207374616b656420746f2077697468647261770000000000604482015260640161026f565b33600081815260208190526040808220805490839055905190929183156108fc02918491818181858888f193505050501580156104fb573d6000803e3d6000fd5b5050565b600460029054906101000a90046001600160a01b03166001600160a01b0316639d9a7fe96040518163ffffffff1660e01b8152600401602060405180830381865afa158015610552573d6000803e3d6000fd5b505050506040513d601f19601f820116820180604052508101906105769190610767565b6004805461ff0019166101009215158302179081905560ff919004161561059c57600080fd5b600060015460ff1660028111156105b5576105b56106bd565b1480156105c3575060035442115b61061b5760405162461bcd60e51b8152602060048201526024808201527f43616e206f6e6c792065786563757465206f6e636520616674657220646561646044820152636c696e6560e01b606482015260840161026f565b670de0b6b3a764000047106106a157600460029054906101000a90046001600160a01b03166001600160a01b031663522e1177476040518263ffffffff1660e01b81526004016000604051808303818588803b15801561067a57600080fd5b505af115801561068e573d6000803e3d6000fd5b50506001805460ff191681179055505050565b6004805460ff1990811660019081179092558154166002179055565b634e487b7160e01b600052602160045260246000fd5b60208101600383106106f557634e487b7160e01b600052602160045260246000fd5b91905290565b60006020828403121561070d57600080fd5b81356001600160a01b038116811461072457600080fd5b9392505050565b634e487b7160e01b600052601160045260246000fd5b808201808211156103475761034761072b565b818103818111156103475761034761072b565b60006020828403121561077957600080fd5b8151801515811461072457600080fdfea2646970667358221220379eb387e11df4f03f39ccb8683747163a6a7c8ef7a3101fde7dda7bbe3274d164736f6c63430008140033",
+  "devdoc": {
+    "kind": "dev",
+    "methods": {},
+    "version": 1
+  },
+  "userdoc": {
+    "kind": "user",
+    "methods": {},
+    "version": 1
+  },
+  "storageLayout": {
+    "storage": [
+      {
+        "astId": 25,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "balances",
+        "offset": 0,
+        "slot": "0",
+        "type": "t_mapping(t_address,t_uint256)"
+      },
+      {
+        "astId": 37,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "currentState",
+        "offset": 0,
+        "slot": "1",
+        "type": "t_enum(State)32"
+      },
+      {
+        "astId": 41,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "deploymentTime",
+        "offset": 0,
+        "slot": "2",
+        "type": "t_uint256"
+      },
+      {
+        "astId": 46,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "deadline",
+        "offset": 0,
+        "slot": "3",
+        "type": "t_uint256"
+      },
+      {
+        "astId": 49,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "openForWithdraw",
+        "offset": 0,
+        "slot": "4",
+        "type": "t_bool"
+      },
+      {
+        "astId": 51,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "isComplete",
+        "offset": 1,
+        "slot": "4",
+        "type": "t_bool"
+      },
+      {
+        "astId": 54,
+        "contract": "contracts/Staker.sol:Staker",
+        "label": "exampleExternalContract",
+        "offset": 2,
+        "slot": "4",
+        "type": "t_contract(ExampleExternalContract)12"
+      }
+    ],
+    "types": {
+      "t_address": {
+        "encoding": "inplace",
+        "label": "address",
+        "numberOfBytes": "20"
+      },
+      "t_bool": {
+        "encoding": "inplace",
+        "label": "bool",
+        "numberOfBytes": "1"
+      },
+      "t_contract(ExampleExternalContract)12": {
+        "encoding": "inplace",
+        "label": "contract ExampleExternalContract",
+        "numberOfBytes": "20"
+      },
+      "t_enum(State)32": {
+        "encoding": "inplace",
+        "label": "enum Staker.State",
+        "numberOfBytes": "1"
+      },
+      "t_mapping(t_address,t_uint256)": {
+        "encoding": "mapping",
+        "key": "t_address",
+        "label": "mapping(address => uint256)",
+        "numberOfBytes": "32",
+        "value": "t_uint256"
+      },
+      "t_uint256": {
+        "encoding": "inplace",
+        "label": "uint256",
+        "numberOfBytes": "32"
+      }
+    }
+  }
+}
